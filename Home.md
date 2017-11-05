@@ -1,1 +1,5 @@
-Welcome to the Practice wiki!
+### [Gitのインストール](Gitのインストール)
+
+### [リポジトリのclone方法](リポジトリのclone方法)
+
+### [リポジトリへの反映手順](リポジトリへの反映手順)
