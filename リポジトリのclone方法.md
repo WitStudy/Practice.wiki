@@ -1,13 +1,13 @@
-### 1. ���|�W�g����clone����B 
+### 1. リポジトリをcloneする。 
 
-�C�ӂ̍�ƃf�B���N�g����p�ӂ��A�R�}���h�v�����v�g���J��<br>
-`git clone ***`�i***�ɂ�clone�������|�W�g����URL�j����͂��܂��B
+任意の作業ディレクトリを用意し、コマンドプロンプトを開き<br>
+`git clone ***`（***にはcloneしたいリポジトリのURL）を入力します。
 
-��jWitStudy��Practice���|�W�g�����擾����ꍇ
-`git clone https://github.com/WitStudy/Practice.git`�Ɠ��͂��܂��B
+例）WitStudyのPracticeリポジトリを取得する場合
+`git clone https://github.com/WitStudy/Practice.git`と入力します。
 
-### 2. clone�����f�B���N�g���ɓ��蒆�g���m�F����B
+### 2. cloneしたディレクトリに入り中身を確認する。
 
-�擾�ł�����A �f�B���N�g���ɓ���A`git pull` �Ɠ��͂��Ă݂Ă��������B<br>
-���L�̂悤�ɕ\�������ΐ������擾����Ă��܂��B
+取得できたら、 ディレクトリに入り、`git pull` と入力してみてください。<br>
+下記のように表示されれば正しく取得されています。
 ![](https://github.com/WitStudy/Practice/blob/resources/command_2.png) 
